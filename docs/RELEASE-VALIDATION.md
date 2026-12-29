@@ -1,3 +1,9 @@
+# 0.1.2 validation
+
+The release review covered public Git history, the previous distribution ZIP, local setup and upgrade, the storefront production build, and dependency advisories. The second setup preserved the existing private environment file. npm audit and pip-audit reported no known advisories after updates. The Python scan covered installed registry packages and a separate resolution of deployment requirements. Seven editable Anthropic source packages are pinned by upstream commit and outside that registry scan.
+
+The separate hosted retail demo completed a $79 Stripe Link sandbox checkout through chat and owner review. Reloading showed one order, an empty cart, and $421 remaining of $500. That walkthrough does not validate a connected purchase from this ZIP or a production buyer executor.
+
 # 0.1.1 validation
 
 The 2026-09-29 hardening update passes 49 Python tests, three JavaScript routing tests, pinned-upstream contract checks, and retail and standalone-host smoke checks. New regressions verify that missing or malformed sandbox opt-in fails before credentialed clients or storage are constructed, while explicit opt-in enables the fixture. All automated service calls use mocks or fake credentials.

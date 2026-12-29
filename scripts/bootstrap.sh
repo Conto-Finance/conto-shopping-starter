@@ -30,7 +30,7 @@ fi
 
 git -C "$RUNTIME_ROOT" fetch --quiet origin "$UPSTREAM_REVISION"
 git -C "$RUNTIME_ROOT" checkout --quiet --detach "$UPSTREAM_REVISION"
-git -C "$RUNTIME_ROOT" show "$UPSTREAM_REVISION:requirements.txt" > "$RUNTIME_ROOT/requirements.txt"
+cp "$DEMO_ROOT/scripts/runtime-requirements.txt" "$RUNTIME_ROOT/requirements.txt"
 
 while IFS= read -r -d '' overlay_file; do
   relative_path="${overlay_file#"$DEMO_ROOT/overlay/"}"
@@ -45,8 +45,9 @@ fi
 
 (
   cd "$RUNTIME_ROOT"
-  .venv/bin/pip install -q -r requirements.txt
-  .venv/bin/pip install -q -r "$DEMO_ROOT/deploy/requirements.txt"
+  .venv/bin/python -m pip install -q pip==26.3.1 setuptools==84.1.0
+  .venv/bin/python -m pip install -q -r requirements.txt
+  .venv/bin/pip check
   cd examples
   npm ci --silent
 )

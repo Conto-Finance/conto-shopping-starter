@@ -14,4 +14,4 @@ Hosted state uses KV adapters; local state uses memory. Use an isolated KV store
 
 The webhook signing secret is captured by the gateway at startup. A missing or mismatched secret fails signature validation. Verify actual event delivery with Stripe; a mocked test cannot confirm deployment credentials or routing. Conto authorization does not itself mark Stripe payment complete.
 
-Preparation copies source into the ignored runtime and replaces its requirements file for deployment. The next `./dev setup` restores upstream requirements before reinstalling dependencies. This repository does not automatically publish, provision paid services, or create remote infrastructure.
+Preparation copies source into the ignored runtime and replaces its requirements file for deployment. The next `./dev setup` restores the starter’s patched runtime requirements before reinstalling dependencies. This repository does not automatically publish, provision paid services, or create remote infrastructure.
