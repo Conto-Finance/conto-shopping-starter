@@ -8,7 +8,13 @@ Conto belongs in the buyer's agent runtime, payment tools, or signing environmen
 
 [Original 0.1.0 article (historical fixture)](blog/introducing-conto-shopping-starter.md) · [Try the shopping demo](https://conto.finance/demos/claude/retail) · [Setup](docs/SETUP.md) · [Buyer integration guide](docs/CONNECT-YOUR-STORE.md) · [Checkout walkthrough](docs/CHECKOUT.md)
 
+## Hosted demo and local preview
+
+The [hosted shopping demo](https://conto.finance/demos/claude/retail) runs a separate implementation. Choose **Try owner approval** there to review a $79 coffee maker against a $50 threshold and continue through Stripe Link in test mode. The local starter uses its own catalog and merchant fixture. Use the [checkout walkthrough](docs/CHECKOUT.md) for local testing and [buyer-side control guide](https://conto.finance/docs/introduction/concepts) for executor integration.
+
 ## Run it
+
+Upgrading from 0.1.1? Run `./dev setup` again to apply the updated dependencies. Keep your existing private `.env`.
 
 Prerequisites: Git, Python 3.11+, Node 22+, and npm. Running the connected app also requires an Anthropic API key, a Stripe **test** secret key, and three Conto account values. [Request starter access from Conto](https://conto.finance/contact) for the organization key, owner membership ID, and dedicated testnet wallet ID. Account provisioning is not automated in this preview.
 
@@ -57,7 +63,7 @@ Claude selects products -> backend builds authoritative cart
                                           verify and record payment
 ```
 
-This diagram describes the fixture only. Stripe processes a test payment using details supplied by the shopper on its hosted page. The merchant-side session gate does not establish a buyer-side execution boundary. The starter neither executes a wallet transfer nor provides autonomous purchasing on unrelated merchant websites; supported buyer paths are described in the [canonical architecture](https://conto.finance/docs/guides/buyer-side-control).
+This diagram describes the fixture only. Stripe processes a test payment using details supplied by the shopper on its hosted page. The merchant-side session gate does not establish a buyer-side execution boundary. The starter neither executes a wallet transfer nor provides autonomous purchasing on unrelated merchant websites; supported buyer paths are described in the [canonical architecture](https://conto.finance/docs/introduction/concepts).
 
 ## What you get
 

@@ -1,6 +1,6 @@
 # Connect a buyer agent
 
-This starter is a sandbox fixture with a fictional catalog and merchant-owned Stripe test checkout. To build a supported Conto integration, put policy evaluation in the buyer's agent runtime and require authorization at its payment executor. The agent owner or budget holder sets policy; merchant catalog data, offers, and checkout details supply transaction information only. Follow the [buyer-side architecture](https://conto.finance/docs/guides/buyer-side-control) and verify the capabilities of your chosen payment path.
+This starter is a sandbox fixture with a fictional catalog and merchant-owned Stripe test checkout. To build a supported Conto integration, put policy evaluation in the buyer's agent runtime and require authorization at its payment executor. The agent owner or budget holder sets policy; merchant catalog data, offers, and checkout details supply transaction information only. Follow the [buyer-side architecture](https://conto.finance/docs/introduction/concepts) and verify the capabilities of your chosen payment path.
 
 ## Start at the checkout handoff
 

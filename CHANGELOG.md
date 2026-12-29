@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 — Developer preview
+
+- Update the shopping workspace lockfile and Python dependencies. Keep cryptography at 50.0.0 for local and deployed installs.
+- Distinguish the hosted Link walkthrough from the local merchant fixture.
+- Run `./dev setup` again after upgrading.
+
 ## 0.1.1 — 2026-09-29
 
 Demo administration now requires explicit sandbox opt-in before API clients are constructed, including when starting the hosted API directly. Provisioning, policy edits, and visitor approvals are isolated in `api/demo/control_plane.py`. The README and technical guides distinguish the merchant-owned Stripe fixture from a buyer-side execution integration. Existing installations must explicitly set `CONTO_SANDBOX_DEMO_ENABLED=true` for an isolated sandbox organization and dedicated testnet wallet.
